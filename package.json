@@ -1,0 +1,13 @@
+{
+  "name": "mini-game-lab",
+  "version": "1.0.0",
+  "description": "A tiny Mario-like platformer rebuilt with Node.js and browser Canvas.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/game.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
